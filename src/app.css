@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --lacoste-green: #004526;
+  --lacoste-light-green: #00703c;
+  --lacoste-gold: #c4a35a;
+  --lacoste-cream: #f5f5f0;
+  --lacoste-dark: #1a1a1a;
+  --lacoste-gray: #6b7280;
+}
+
+@theme {
+  --color-lacoste-green: #004526;
+  --color-lacoste-light-green: #00703c;
+  --color-lacoste-gold: #c4a35a;
+  --color-lacoste-cream: #f5f5f0;
+  --color-lacoste-dark: #1a1a1a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--lacoste-dark);
+  background-color: white;
+}
+
+.btn-primary {
+  @apply bg-lacoste-green text-white px-6 py-3 font-medium hover:bg-lacoste-light-green transition-colors duration-300;
+}
+
+.btn-secondary {
+  @apply border-2 border-lacoste-green text-lacoste-green px-6 py-3 font-medium hover:bg-lacoste-green hover:text-white transition-colors duration-300;
+}
+
+.section-padding {
+  @apply py-16 md:py-24 px-4 md:px-8;
+}
+
+.container-custom {
+  @apply max-w-7xl mx-auto;
+}

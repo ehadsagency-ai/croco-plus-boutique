@@ -1,0 +1,22 @@
+<script lang="ts">
+  import '../app.css';
+  import Navbar from '$lib/components/Navbar.svelte';
+  import Footer from '$lib/components/Footer.svelte';
+  
+  let { children } = $props();
+</script>
+
+<svelte:head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>CROCO+ | Boutique en ligne</title>
+</svelte:head>
+
+<div class="min-h-screen flex flex-col">
+  <Navbar />
+  <main class="flex-grow">
+    {@render children()}
+  </main>
+  <Footer />
+</div>
