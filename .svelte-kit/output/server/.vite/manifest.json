@@ -1,0 +1,234 @@
+{
+  ".svelte-kit/generated/server/internal.js": {
+    "file": "internal.js",
+    "name": "internal",
+    "src": ".svelte-kit/generated/server/internal.js",
+    "isEntry": true,
+    "imports": [
+      "_internal.js",
+      "_environment.js"
+    ]
+  },
+  "_BlogCard.js": {
+    "file": "chunks/BlogCard.js",
+    "name": "BlogCard",
+    "imports": [
+      "_index.js",
+      "_context.js"
+    ]
+  },
+  "_blog.js": {
+    "file": "chunks/blog.js",
+    "name": "blog"
+  },
+  "_context.js": {
+    "file": "chunks/context.js",
+    "name": "context"
+  },
+  "_environment.js": {
+    "file": "chunks/environment.js",
+    "name": "environment"
+  },
+  "_exports.js": {
+    "file": "chunks/exports.js",
+    "name": "exports"
+  },
+  "_index.js": {
+    "file": "chunks/index.js",
+    "name": "index",
+    "imports": [
+      "_context.js",
+      "_utils.js"
+    ]
+  },
+  "_index2.js": {
+    "file": "chunks/index2.js",
+    "name": "index",
+    "imports": [
+      "_context.js"
+    ]
+  },
+  "_internal.js": {
+    "file": "chunks/internal.js",
+    "name": "internal",
+    "imports": [
+      "_index.js",
+      "_context.js",
+      "_environment.js"
+    ]
+  },
+  "_products.js": {
+    "file": "chunks/products.js",
+    "name": "products",
+    "imports": [
+      "_index.js",
+      "_context.js"
+    ]
+  },
+  "_shared.js": {
+    "file": "chunks/shared.js",
+    "name": "shared",
+    "imports": [
+      "_utils2.js",
+      "_utils.js"
+    ]
+  },
+  "_state.svelte.js": {
+    "file": "chunks/state.svelte.js",
+    "name": "state.svelte",
+    "imports": [
+      "_context.js"
+    ]
+  },
+  "_stores.js": {
+    "file": "chunks/stores.js",
+    "name": "stores",
+    "imports": [
+      "_context.js",
+      "_exports.js",
+      "_utils2.js",
+      "_state.svelte.js"
+    ]
+  },
+  "_utils.js": {
+    "file": "chunks/utils.js",
+    "name": "utils"
+  },
+  "_utils2.js": {
+    "file": "chunks/utils2.js",
+    "name": "utils"
+  },
+  "node_modules/.pnpm/@sveltejs+kit@2.49.5_@sveltejs+vite-plugin-svelte@6.2.4_svelte@5.46.4_vite@7.3.1_jiti@2_5de14ff7f1317ae6ec4df2e0c342703a/node_modules/@sveltejs/kit/src/runtime/app/server/remote/index.js": {
+    "file": "remote-entry.js",
+    "name": "remote-entry",
+    "src": "node_modules/.pnpm/@sveltejs+kit@2.49.5_@sveltejs+vite-plugin-svelte@6.2.4_svelte@5.46.4_vite@7.3.1_jiti@2_5de14ff7f1317ae6ec4df2e0c342703a/node_modules/@sveltejs/kit/src/runtime/app/server/remote/index.js",
+    "isEntry": true,
+    "imports": [
+      "_shared.js",
+      "_utils.js",
+      "_environment.js"
+    ]
+  },
+  "node_modules/.pnpm/@sveltejs+kit@2.49.5_@sveltejs+vite-plugin-svelte@6.2.4_svelte@5.46.4_vite@7.3.1_jiti@2_5de14ff7f1317ae6ec4df2e0c342703a/node_modules/@sveltejs/kit/src/runtime/components/svelte-5/error.svelte": {
+    "file": "entries/fallbacks/error.svelte.js",
+    "name": "entries/fallbacks/error.svelte",
+    "src": "node_modules/.pnpm/@sveltejs+kit@2.49.5_@sveltejs+vite-plugin-svelte@6.2.4_svelte@5.46.4_vite@7.3.1_jiti@2_5de14ff7f1317ae6ec4df2e0c342703a/node_modules/@sveltejs/kit/src/runtime/components/svelte-5/error.svelte",
+    "isEntry": true,
+    "imports": [
+      "_context.js",
+      "_state.svelte.js",
+      "_exports.js",
+      "_utils2.js",
+      "_index2.js"
+    ]
+  },
+  "node_modules/.pnpm/@sveltejs+kit@2.49.5_@sveltejs+vite-plugin-svelte@6.2.4_svelte@5.46.4_vite@7.3.1_jiti@2_5de14ff7f1317ae6ec4df2e0c342703a/node_modules/@sveltejs/kit/src/runtime/server/index.js": {
+    "file": "index.js",
+    "name": "index",
+    "src": "node_modules/.pnpm/@sveltejs+kit@2.49.5_@sveltejs+vite-plugin-svelte@6.2.4_svelte@5.46.4_vite@7.3.1_jiti@2_5de14ff7f1317ae6ec4df2e0c342703a/node_modules/@sveltejs/kit/src/runtime/server/index.js",
+    "isEntry": true,
+    "imports": [
+      "_utils.js",
+      "_environment.js",
+      "_shared.js",
+      "_index.js",
+      "_exports.js",
+      "_utils2.js",
+      "_index2.js",
+      "_internal.js"
+    ]
+  },
+  "src/routes/+layout.svelte": {
+    "file": "entries/pages/_layout.svelte.js",
+    "name": "entries/pages/_layout.svelte",
+    "src": "src/routes/+layout.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index.js",
+      "_stores.js",
+      "_context.js"
+    ],
+    "css": [
+      "_app/immutable/assets/_layout.CLROv8Ip.css"
+    ]
+  },
+  "src/routes/+layout.ts": {
+    "file": "entries/pages/_layout.ts.js",
+    "name": "entries/pages/_layout.ts",
+    "src": "src/routes/+layout.ts",
+    "isEntry": true
+  },
+  "src/routes/+page.svelte": {
+    "file": "entries/pages/_page.svelte.js",
+    "name": "entries/pages/_page.svelte",
+    "src": "src/routes/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index.js",
+      "_products.js",
+      "_blog.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/article/[slug]/+page.svelte": {
+    "file": "entries/pages/article/_slug_/_page.svelte.js",
+    "name": "entries/pages/article/_slug_/_page.svelte",
+    "src": "src/routes/article/[slug]/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index.js",
+      "_stores.js",
+      "_BlogCard.js",
+      "_blog.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/blog/+page.svelte": {
+    "file": "entries/pages/blog/_page.svelte.js",
+    "name": "entries/pages/blog/_page.svelte",
+    "src": "src/routes/blog/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index.js",
+      "_BlogCard.js",
+      "_blog.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/boutique/+page.svelte": {
+    "file": "entries/pages/boutique/_page.svelte.js",
+    "name": "entries/pages/boutique/_page.svelte",
+    "src": "src/routes/boutique/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index.js",
+      "_exports.js",
+      "_utils2.js",
+      "_context.js",
+      "_state.svelte.js",
+      "_products.js"
+    ]
+  },
+  "src/routes/contact/+page.svelte": {
+    "file": "entries/pages/contact/_page.svelte.js",
+    "name": "entries/pages/contact/_page.svelte",
+    "src": "src/routes/contact/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index.js",
+      "_context.js"
+    ]
+  },
+  "src/routes/produit/[id]/+page.svelte": {
+    "file": "entries/pages/produit/_id_/_page.svelte.js",
+    "name": "entries/pages/produit/_id_/_page.svelte",
+    "src": "src/routes/produit/[id]/+page.svelte",
+    "isEntry": true,
+    "imports": [
+      "_index.js",
+      "_stores.js",
+      "_products.js",
+      "_context.js"
+    ]
+  }
+}
