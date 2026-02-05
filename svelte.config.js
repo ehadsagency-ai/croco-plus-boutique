@@ -13,6 +13,9 @@ const config = {
 			precompress: false,
 			strict: true
 		}),
+		paths: {
+			base: '/croco-plus-boutique'
+		},
 		prerender: {
 			entries: [
 				'/',
@@ -36,7 +39,8 @@ const config = {
 				'/article/collection-femme-printemps-ete',
 				'/article/mode-enfant-style-confort',
 				'/article/histoire-polo-rene-lacoste'
-			]
+			],
+			handleHttpError: 'warn'
 		}
 	}
 };
